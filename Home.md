@@ -9,7 +9,7 @@ It features a nice and pretty web UI to upload new items and arrange them along 
 
 The technology behind it includes _preact_, _redux_ and _SASS_ on the frontend and _nodeJS_, _graphql_, _express_ and _mysql_ on the backend.
 
-See the [installation page](https://github.com/nethruster/nethloader/wiki/Setup-and-Installation) for more details on how to get Nethloader up and running.
+See the [installation page](https://github.com/nethruster/nethloader/wiki/Installation) for more details on how to get Nethloader up and running.
 
 
 
