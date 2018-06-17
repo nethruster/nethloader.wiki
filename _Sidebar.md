@@ -2,7 +2,7 @@
 
 <p style="font-size: .9em;">Credentials:</p>
 
-`username: demo`
+`username: demo@demo.com`
 
 `password: demo`
 
