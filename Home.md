@@ -15,7 +15,7 @@ See the [installation page](https://github.com/nethruster/nethloader/wiki/Instal
 
 Demo Credentials:
 
-`username: demo`
+`username: demo@demo.com`
 
 `password: demo`
 
