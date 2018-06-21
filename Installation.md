@@ -9,6 +9,7 @@ Nethloader consists of two parts:
 * `npm `or `yarn ` _**(recommended)**_
 * `ffmpeg`
 * A relational database
+* NodeJS
 
 ***
 First of all, create a new file in `server/config/MACHINENAME.machine.config.json`, where you'll add the server config. 
@@ -18,27 +19,49 @@ Replace `MACHINENAME` by your machine hostname. Take `config.js` as the config m
 
 Then, inside the `server/` folder, run the  following scripts in order:
 
-#### Yarn
+#### If you use Yarn
 - `yarn` - Install and update dependencies. _**(only necessary once)**_
 - `yarn setup` - Configure the server using the cli installer _**(only necessary once)**_
 - `yarn start` - Start the server
 
-#### NPM
+#### If you use NPM
 - `npm install` - Install and update dependencies. _**(only necessary once)**_
 - `npm run setup` - Configure the server using the cli installer _**(only necessary once)**_
 - `npm run start` - Start the server
 
 
+If you want to use the frontend you'll need to setup a proxy in order to serve the backend from your web server.
+Nethloader backend can also be setup as a systemd service, opening it automatically on system bootup and allowing easier management.
+
+
 ## Setting up the frontend
+#### Requirements:
+* `npm `or `yarn ` _**(recommended)**_
+* `A web server`
+* NodeJS
 
-**Adjust the config**
+**Before building**:
 
-**Change the language** _(optional)_
+Copy and rename `client/src/assets/config.default.js` to `client/src/assets/config.js` then adjust the settings as needed.
 
-**Customze colors** _(optional)_
+_(optional)_
+Change the locale by copying the contents of your language file from `client/src/assets/locales/COUNTRYCODE.js` to client `/src/assets/locale.js`, overriding the existing content. Where `COUNTRYCODE` is your country code in 
 
-**Compile**
+_(optional)_
+Tweak colors and other layout settings by editing `client/src/assets/style-vars.scss`.
 
-**Serve with nginx**
+**Building**:
 
+Inside the `client/` folder, run the following scripts in order:
+#### If you use Yarn
+- `yarn` - Install and update dependencies. _**(only necessary once)**_
+- `yarn build` - Build Nethloader frontend to the `client/dist` folder. 
+
+
+#### If you use NPM
+- `npm install` - Install and update dependencies. _**(only necessary once)**_
+- `npm run build` - Build Nethloader frontend to the `client/dist` folder. 
+
+
+Now serve the contents of `client/dist` with your favourite web server _(preferably nginx)_.
 
