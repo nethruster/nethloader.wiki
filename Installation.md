@@ -46,7 +46,7 @@ Nethloader backend can also be setup as a systemd service, opening it automatica
 
 Copy and rename `client/src/assets/config.default.js` to `client/src/assets/config.js` and then adjust the settings as needed.
 
-_(optional)_ - Change the locale by copying the contents of your language file from `client/src/assets/locales/COUNTRYCODE.js` to client `/src/assets/locale.js`, overriding the existing content. `COUNTRYCODE` is your country code in 
+_(optional)_ - Change the locale by copying the contents of your language file from `client/src/assets/locales/COUNTRYCODE.js` to client `/src/assets/locale.js`, overriding the existing content. `COUNTRYCODE` is your country code in the common ISO format.
 
 _(optional)_ - Tweak colors and other layout settings by editing `client/src/assets/style-vars.scss`.
 
