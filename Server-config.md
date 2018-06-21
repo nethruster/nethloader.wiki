@@ -3,32 +3,41 @@ Detailed configuration:
 ```javascript
 {
   "server": {
-    "address": "", // The server address, can be empty for localhost
-    "port": 4000, // Server running port
-    "serveImages": true, // Whether or not to serve the images
-    "cors": { // Cross origin requests settings
+    // The server address, can be empty for localhost
+    "address": "",
+    // Server runtime port
+    "port": 4000,
+    // Whether or not to serve the images
+    "serveImages": true,
+    // Cross origin requests settings
+    "cors": { 
       "enabled": true,
       "options": {
         "origin": true
       }
     },
-    "publicDomain": "http://localhost:4000", // Public server endpoint
+    // Public API endpoint
+    "publicDomain": "http://localhost:4000", 
     "allowRegistration": true,
     "maxFileSize": "Infinite",
-    "clientPath": "$appdir/../client/dist" // Nethloader Web Frontend location
+    // Nethloader Web Frontend location
+    "clientPath": "$appdir/../client/dist" 
   },
   "security": {
-    "jwtSecret": "AAA" // Secret key for jwt API authentication
+    // Secret key for jwt API authentication
+    "jwtSecret": "AAA"
   },
   "storage": {
-    "imagesPath": "$appdir/images", // Where to store Nethloader uploaded files
+    // Where to store Nethloader uploaded files
+    "imagesPath": "$appdir/images", 
     "supportedExtensions": {
       "image": ["png", "jpg", "jpeg", "svg", "webp"],
       "video": ["mp4", "ogg", "webm", "gif"]
     },
     "unprocessableExtensions":  ["webp", "webm", "svg"]
   },
-  "database": { // Database configuration, 
+  // Database configuration, 
+  "database": { 
     "username": "root",
     "password": "123456",
     "database": "nethloader",
