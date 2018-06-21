@@ -12,7 +12,7 @@ Environment=NODE_PORT=4000
 WorkingDirectory=/nethloader/backend/dist/folder
 Type=simple
 User=www-data
-ExecStart=/node/installation/folder /nethloader/backend/dist/folder/index.js
+ExecStart=/nodejs/installation/folder /nethloader/backend/dist/folder/index.js
 Restart=on-failure
 
 [Install]
