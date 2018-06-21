@@ -30,9 +30,10 @@ Then, inside the `server/` folder, run the  following scripts in order:
 - `npm run start` - Start the server
 
 
-If you want to use the frontend you'll need to setup a proxy in order to serve the backend from your web server.
-Nethloader backend can also be setup as a systemd service, opening it automatically on system bootup and allowing easier management.
+If you want to use the frontend you'll need to setup a proxy in order to serve the backend from your web server. [Example nginx proxy config](https://github.com/nethruster/nethloader/wiki/Example-nginx-proxy-config).
 
+Nethloader backend can also be setup as a systemd service, opening it automatically on system bootup and allowing easier management.
+[Example systemd .service unit](https://github.com/nethruster/nethloader/wiki/Example-nethloader-systemd-service)
 
 ## Setting up the frontend
 #### Requirements:
