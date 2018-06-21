@@ -1,6 +1,6 @@
 This is an example `.service` file in the systemd folder. For example `/etc/systemd/system/nethloader.service`. 
 
-Once saved, you can use it as any other system service with restart/stop/start.
+Once saved, you can use it as any other system service with restart/stop/start and when enabled it will start at boot too.
 
 ```Shell
 [Unit]
