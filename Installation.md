@@ -12,7 +12,6 @@ Nethloader consists of two parts:
 * A relational database
 
 
-***
 First of all, create a new file in `server/config/MACHINENAME.machine.config.json`, where you'll add the server config. 
 Replace `MACHINENAME` by your machine hostname. Take `config.js` as the config model.
 
