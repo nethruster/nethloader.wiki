@@ -8,8 +8,9 @@ Nethloader consists of two parts:
 #### Requirements:
 * `npm `or `yarn ` _**(recommended)**_
 * `ffmpeg`
+* `nodejs`
 * A relational database
-* NodeJS
+
 
 ***
 First of all, create a new file in `server/config/MACHINENAME.machine.config.json`, where you'll add the server config. 
@@ -37,8 +38,9 @@ Nethloader backend can also be setup as a systemd service, opening it automatica
 ## Setting up the frontend
 #### Requirements:
 * `npm `or `yarn ` _**(recommended)**_
+* `nodejs`
 * `A web server`
-* NodeJS
+
 
 **Before building**:
 
