@@ -1,4 +1,5 @@
-This is an example `.service` file in the systemd folder. For example /etc/systemd/system/nethloader.service. 
+This is an example `.service` file in the systemd folder. For example `/etc/systemd/system/nethloader.service`. 
+
 Once saved, you can use it as any other system service with restart/stop/start.
 
 ```Shell
