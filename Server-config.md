@@ -1,3 +1,5 @@
+Detailed configuration:
+
 ```javascript
 {
   "server": {
