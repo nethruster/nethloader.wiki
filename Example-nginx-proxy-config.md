@@ -1,3 +1,5 @@
+This is a portion of an example nginx configuration including the proxies to serve Nethloader backend.
+Keep in mind the paths stored in the config files.
 
 ```nginx
 ...
