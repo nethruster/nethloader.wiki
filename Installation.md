@@ -39,7 +39,7 @@ Nethloader backend can also be setup as a systemd service, opening it automatica
 #### Requirements:
 * `npm `or `yarn ` _**(recommended)**_
 * `nodejs`
-* `A web server`
+* A web server
 
 
 **Before building**:
