@@ -2,10 +2,7 @@
 
 Nethloader consists of two parts: 
 - A **_backend_**, which contains the core logic of the service and serves the API.
-- A **_frontend_**, which connects to said backend and provides a web interface to consume the API to more easily manage the Nethloader instance.
-
-
-
+- A **_frontend_**, which consumes the API to more easily manage the Nethloader instance.
 
 ## Setting up the backend
 #### Requirements:
